@@ -1,0 +1,13 @@
+{
+  "name": "Strohut",
+  "short_name": "Strohut",
+  "description": "Kagoshima at dusk. The city lights up when Strohut is around.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d1a",
+  "theme_color": "#0b0d1a",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

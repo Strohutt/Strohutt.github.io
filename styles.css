@@ -1,0 +1,90 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #05060d;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.city {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100%;
+  display: block;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.name,
+.status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.spot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  color: transparent;
+  font-size: 1px;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+.spot:focus-visible {
+  outline: 2px solid #ffc56b;
+  outline-offset: 3px;
+}
+
+.is-flat .city { display: none; }
+
+body.is-flat {
+  background: #0b0d1a url("/scene/kagoshima.webp") center bottom / cover no-repeat;
+}
+
+.is-flat .card {
+  position: fixed;
+  left: clamp(20px, 5vw, 64px);
+  bottom: clamp(20px, 6vh, 64px);
+  padding: 18px 22px 16px;
+  background: #000;
+  color: #fff;
+  font: 900 16px/1.5 "Zen Kaku Gothic New", sans-serif;
+}
+
+.is-flat .name,
+.is-flat .status {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  clip-path: none;
+}
+
+.is-flat .name {
+  font: 400 44px/1 "Dela Gothic One", sans-serif;
+  margin-bottom: 10px;
+}
+
+.is-flat .spot {
+  position: static;
+  display: inline-block;
+  margin-right: 18px;
+  color: #ffc56b;
+  font-size: inherit;
+  transform: none !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+.is-flat .spot[data-spot="board"] { display: none; }
